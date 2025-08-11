@@ -1,0 +1,20 @@
+Total de tweets con hashtags: 15
+Total de reglas generadas: 0
+
+Hashtags más frecuentes:
+  - #cancun: 9 ocurrencias
+  - #viaje: 4 ocurrencias
+  - #mexico: 4 ocurrencias
+  - #aventura: 3 ocurrencias
+  - #caribe: 2 ocurrencias
+  - #descuento: 2 ocurrencias
+  - #foodie: 2 ocurrencias
+  - #tips: 2 ocurrencias
+  - #playa: 2 ocurrencias
+  - #historia: 2 ocurrencias
+
+Principales reglas (por lift):
+
+Interpretación sugerida:
+  • Los hashtags con mayor lift indican combinaciones más fuertes de lo esperado por azar.
+  • Úsalos para campañas: publicar contenidos que combinen estos hashtags puede mejorar el alcance.
